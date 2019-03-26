@@ -156,7 +156,7 @@ User can be identified as a person, who has a problem or a solution. It is a per
 Question is the problem summarized to one sentence. This question is then sent to the API. Question is caused by a problem for which the user is trying to find a solution. One question can have many answers.
 <br>
 <h3>Answer</h3>
-Answer is considered as a solution for a question. It is always related to a question and cannot exist without having a question for which it answers to. One answer can be linked to many questions.
+Answer is considered as a solution for a question. It is always related to a question and cannot exist without having a question for which it answers to. One answer can be linked to only to one question.
 <br>
 <h3>Question author</h3>
 Question authors are a group af users who distribute the questions to system through REST API. 
@@ -164,7 +164,7 @@ Question authors are a group af users who distribute the questions to system thr
 <h3>Answer contributor</h3>
 Answer contributors is another group of users, which is different from people that makes the questions. Answer contributors are users that send an answer to a certain question. 
 <br><br><br>
-<img src="uploads/Concepts.jpg"></img>
+<img src="uploads/Concepts_v1.jpg"></img>
 
 ## API uses
 
