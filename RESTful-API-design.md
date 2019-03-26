@@ -1,9 +1,9 @@
 # Important information for Deadline 3
 
-
-:bangbang:&nbsp;&nbsp;**This chapter should be completed by Deadline 3** *(see course information at [Lovelace](http://lovelace.oulu.fi))*
+:bangbang:&nbsp;&nbsp;**This chapter should be completed by Deadline 3** _(see course information at [Lovelace](http://lovelace.oulu.fi))_
 
 ---
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Chapter summary</strong>
@@ -30,6 +30,7 @@ In this chapter, the students&nbsp;<strong>must design the RESTful API.The minim
 </p>
 
 <strong>The recommended step-by-step process &nbsp;is:</strong>
+
 <ol>
 <li><strong>Identify all the resources</strong>&nbsp;to be exposed by the Web API. To that end, students should make an abstraction of the concepts defined in section 1. Be aware that a one-to-one mapping between the resources and the concepts defined in section 1 is not usually the best option. Sometimes it is better to pack several concepts in the same resource.</li>
 <li><strong>Establish the resource hierarchy and assign a URI to each resource.</strong></li>
@@ -56,6 +57,7 @@ In this chapter, the students&nbsp;<strong>must design the RESTful API.The minim
 ---
 
 ---
+
 <details>
 <summary>
 :heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Chapter evaluation (max 25 points)</strong>
@@ -72,7 +74,9 @@ You can get a maximum of 25 points after completing this section. More detailed 
 # RESTful API design
 
 ## Resources and relations
+
 ---
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
@@ -85,7 +89,6 @@ You can get a maximum of 25 points after completing this section. More detailed 
 </ol>
 <img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/Forum_state_diagram.png"></img>
 
-
 </bloquote>
 
 </details>
@@ -93,6 +96,7 @@ You can get a maximum of 25 points after completing this section. More detailed 
 ---
 
 ---
+
 <details>
 <summary>
 :heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Evaluation criteria(max 2.5 points)</strong>
@@ -113,21 +117,22 @@ You can get a maximum of 2.5 points after completing this section.
 
 ---
 
-:pencil2: *This table might serve you as a guide*
+:pencil2: _This table might serve you as a guide_
 
-|  Resource name       | Resource url | Resource description |
-|:-------------------: |:------------:|:--------------------:|
-|Resource Name 1       |              |                      |
-|Resource Name 2       |              |                      |
+|     Resource name      |                   Resource url                   |      Resource description       |
+| :--------------------: | :----------------------------------------------: | :-----------------------------: |
+|  Questions collection  |                  /api/questions                  | Collection of all the questions |
+|     Question item      |           /api/questions/{question id}           |          One question           |
+| Answers for a question |       /api/questions/{question id}/answers       | Answers for a certain question  |
+|   Answers collection   |                   /api/answers                   |  Collection of all the answers  |
+|      Answer item       | /api/questions/{question id}/answers/{answer id} |           One answer            |
 
-
-:pencil2: *Draw here your state machine diagram*
-
-
+:pencil2: <img src="uploads/FAQ-Api.jpg"></img>
 
 ## Uniform interface
 
 ---
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
@@ -143,6 +148,7 @@ Fill the following table with a description of how your resources are exposed to
 ---
 
 ---
+
 <details>
 <summary>
 :heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Evaluation criteria(max 1 point)</strong>
@@ -157,24 +163,24 @@ You can get a maximum of 1 points after completing this section.
 
 </details>
 
-___
+---
 
-:pencil2: *This table might serve you as a guide*
+:pencil2: _This table might serve you as a guide_
 
-|         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
-|:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Resource Name 1|||||| 
-|Resource Name 2||||||  
-|Resource Name 3||||||  
-|Resource Name 4|||||| 
-|Resource Name 5||||||  
+|                        | **GET** | **PUT** | **PATCH** | **POST** | **DELETE** |
+| :--------------------: | :-----: | :-----: | :-------: | :------: | :--------: |
+|  Questions collection  |    X    |         |           |    X     |            |
+|     Question item      |         |    X    |           |          |     X      |
+| Answers for a question |    X    |         |           |    X     |            |
+|   Answers collection   |    X    |         |           |          |            |
+|      Answer item       |         |    X    |           |          |     X      |
 
-:pencil2: *Do not forget to include the sequence diagram*
-
+:pencil2: _Do not forget to include the sequence diagram_
 
 ## API design
 
 ---
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
@@ -182,10 +188,10 @@ ___
 
 <bloquote>
 <p>Use any of the tools presented in Exercise 2 and 3 (e.g. Apiary) to document the API. Follow the format specified in that exercise also.
-You can take the <a href="https://developer.paypal.com/docs/api/">Paypal REST API</a> or <a href="http://docs.tvflix.apiary.io/">TVflix service REST API</a> (created by previous year students) as a model. 
-
+You can take the <a href="https://developer.paypal.com/docs/api/">Paypal REST API</a> or <a href="http://docs.tvflix.apiary.io/">TVflix service REST API</a> (created by previous year students) as a model.
 
 For all resources you must cover:
+
 <ul>
 <li>The possible HTTP methods exposed by this resource</li>
 <li>The headers in the request and responses</li>
@@ -206,6 +212,7 @@ For all resources you must cover:
 ---
 
 ---
+
 <details>
 <summary>
 :heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Evaluation criteria(max 13.5 points)</strong>
@@ -240,15 +247,12 @@ You can get a maximum of 13.5 points in this section:
 
 ---
 
-
-
 :pencil2: <strong>Include here the link to the hypermedia API documentation </strong>
-
-
 
 ## REST conformance
 
 ---
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
@@ -264,6 +268,7 @@ Explain briefly how your API meets REST principles. Focus specially in the four 
 ---
 
 ---
+
 <details>
 <summary>
 :heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Evaluation criteria(max 8 points)</strong>
@@ -290,17 +295,14 @@ You can get a maximum of 8 points in this section:
 
 ---
 
-
-
-:pencil2: *Write here your text*
-
-
+:pencil2: _Write here your text_
 
 ## Resources allocation
-|**Task** | **Student**|**Estimated time**|
-|:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+
+| **Task** | **Student** | **Estimated time** |
+| :------: | :---------: | :----------------: |
+|          |             |                    |
+|          |             |                    |
+|          |             |                    |
+|          |             |                    |
+|          |             |                    |

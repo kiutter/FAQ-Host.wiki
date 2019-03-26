@@ -1,9 +1,9 @@
 # Important information for Deadline 1
 
-
-:bangbang:&nbsp;&nbsp;**This chapter should be completed by Deadline 1** *(see course information at [Lovelace](http://lovelace.oulu.fi))*
+:bangbang:&nbsp;&nbsp;**This chapter should be completed by Deadline 1** _(see course information at [Lovelace](http://lovelace.oulu.fi))_
 
 ---
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Chapter summary</strong>
@@ -27,6 +27,7 @@ In this Chapter you must describe JUST the RESTful API, NOT THE CLIENT. Remember
 ---
 
 ---
+
 <details>
 <summary>
 :heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Chapter evaluation (max 8 points)</strong>
@@ -41,8 +42,11 @@ You can get a maximum of 8 points after completing this Chapter. More detailed e
 ---
 
 # RESTful API description
+
 ## Overview
+
 ---
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
@@ -50,14 +54,13 @@ You can get a maximum of 8 points after completing this Chapter. More detailed e
 
 <bloquote>
 
-Describe the Web API briefly and comment which is the main functionality that it exposes to clients. Focus in the Web API not in the application which is using this API. Take into account that in the end, a WEB API is an encapsualted functionality as well as the interface to access that functionality. This section CANNOT include a description of an application or client that uses the API.  
+Describe the Web API briefly and comment which is the main functionality that it exposes to clients. Focus in the Web API not in the application which is using this API. Take into account that in the end, a WEB API is an encapsualted functionality as well as the interface to access that functionality. This section CANNOT include a description of an application or client that uses the API.
 
 Justify also why you want to implement this API. Comment why a developer would like to integrate this API into their application. Try to "sell" the API to your potential customers.
 
-A really short version of an overview for the RESTful Web API could be: 
+A really short version of an overview for the RESTful Web API could be:
 
 <em>“The discussion forum Web API offers different functionalities to structure non-real-time conversations among the people of a group about topics they are interested in certain topic. Messages are grouped in Threads, that at the same time are grouped in Topics. The messages are accessible to anyone, but posts can only be created by providing credentials of a registered user [...] Clients using this service may implement applications similar to [...]“</em>
-
 
 Remember: The general description IS NOT just a description of the functionality. Try to market your API to potential customers.
 
@@ -68,6 +71,7 @@ Remember: The general description IS NOT just a description of the functionality
 ---
 
 ---
+
 <details>
 <summary>
 :heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Evaluation criteria(max 2.0 points)</strong>
@@ -91,10 +95,14 @@ You can get a maximum of <strong>2 points in this section</strong>
 
 ---
 
-:pencil2: *Write here your description*
+:pencil2: This REST API is a Frequently Asked Questions API, to store and fetch common questions and their possible answers. It is made to store Valtra Engineering questions from designers and store the answers. This project creates the base for the API, for which more resources can be added.
+
+Question is sent from the client with POST command to API, which checks if question already exists. If not, it is created to the database. All questions can be retrieved from client with GET. Also answers can be added from the client to a certain question, with POST. Answer is then stored to the database through API. One question can have multiple answers. Answers and questions can be edited.
 
 ## Main concepts and relations
+
 ---
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
@@ -103,14 +111,13 @@ You can get a maximum of <strong>2 points in this section</strong>
 <bloquote>
 <strong>Define</strong> the <strong>main concepts</strong> and describe the <strong>relations</strong> among them textually. Roughly, a concept is a real-world entity that is expected to be of interest to users. This section will be used in Deadline 3 to generate the list of resources. Students should remember that some of the concepts might not be a resource by themselves, but just a part of it (resource property). In this section, students should not describe the RESTful resources, but identify which are the main ideas of the API. Do not forget to include the relations among the concepts.
 
-A description of the main concepts for the Forum API could be: 
+A description of the main concepts for the Forum API could be:
 
 <em>"The API permits users send messages. The forum contains a list of categories and a list of users. Each category specifies a name, a description and a thread. A thread is [...]The forum may contain 0 or more categories… Each category may have 0 or more threads… Users can write and read messages to a forum thread. A user has a profile, basic information, activity information (stores, for instance, all the messages sent by a user, the messages marked as favorites). [...]The user history contains information of the last 30 messages sent by the user.[…]"</em>
 
 Include a diagram which shows easily the relations among concepts.
 
-This section is important because it outlines the concepts that you will later implement. In particular, the diagram defined here will follow you throughout the project report and you will be adding more details to it. 
-
+This section is important because it outlines the concepts that you will later implement. In particular, the diagram defined here will follow you throughout the project report and you will be adding more details to it.
 
 </bloquote>
 
@@ -119,6 +126,7 @@ This section is important because it outlines the concepts that you will later i
 ---
 
 ---
+
 <details>
 <summary>
 :heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Evaluation criteria(max 1.5 points)</strong>
@@ -137,14 +145,31 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 ---
 
+:pencil2:
 
-
-:pencil2: *Write here your text and draw the diagram*
-
-
+<h2>Concepts:</h2>
+<br>
+<h3>User</h3>
+User can be identified as a person, who has a problem or a solution. It is a person who is using the client to distribute data to REST API.
+<br>
+<h3>Question</h3>
+Question is the problem summarized to one sentence. This question is then sent to the API. Question is caused by a problem for which the user is trying to find a solution. One question can have many answers.
+<br>
+<h3>Answer</h3>
+Answer is considered as a solution for a question. It is always related to a question and cannot exist without having a question for which it answers to. One answer can be linked to many questions.
+<br>
+<h3>Question author</h3>
+Question authors are a group af users who distribute the questions to system through REST API. 
+<br>
+<h3>Answer contributor</h3>
+Answer contributors is another group of users, which is different from people that makes the questions. Answer contributors are users that send an answer to a certain question. 
+<br><br><br>
+<img src="uploads/Concepts.jpg"></img>
 
 ## API uses
+
 ---
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
@@ -159,6 +184,7 @@ Describe at least two clients that could use your Web API. You must explain here
 ---
 
 ---
+
 <details>
 <summary>
 :heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Evaluation criteria(max 2.0 points)</strong>
@@ -178,14 +204,22 @@ In this section you can get a maximum of <strong>2 points</strong>
 
 ---
 
+:pencil2:
 
-
-:pencil2: *Write here your text*
-
-
+<h2>Client 1 - Brainstorming app</h2>
+Client will use both questions and answers API. Users can address some questions that needs a solution. Users can then brainstorm multiple possible solutions as an answers and thus log a variety of ideas.
+<h2>Client 2 - FAQ - Question client</h2>
+Client will use the question API. User can ask a question with the client and question becomes available to other users. As a separate client, user don't necessary need the answer right away. For an example for logging purposes as a mobile app.
+<h2>Client 3 - FAQ - Answer client</h2>
+Client will use the answer API. User can see questions and post an answer to that question. Could be used by experts that are located on office.
+<h2>Client 4 - FAQ - Solutions</h2>
+Client will use both APIs. Users can search question and gets an answers to that question.
+<br>
 
 ## Related work
+
 ---
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
@@ -202,6 +236,7 @@ The purpose of this task is to get more familiar with what an API is. This will 
 ---
 
 ---
+
 <details>
 <summary>
 :heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Evaluation criteria(max 2.5 points)</strong>
@@ -221,17 +256,21 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 ---
 
+:pencil2:
 
-
-:pencil2: *Write here your text*
-
-
+<h2>Similar APIs</h2>
+One similar API for FAQ is <u>SocialBoards FAQ Api</u>. I think it's a pure REST, since it has only GET -method available and no other functionalities. It is not using hypermedia, according to response. It can get all instances, all categories and tags and also articles with different parameters. The Blueprint is very short and doesn't provide much information. 
+https://faq.socialboards.com/socialboards/ is using this API for FAQ-queries.
+<br><br><br>
+Another similar API is <u>Alterra.ai FAQ API</u>. It is a full FAQ-API, that finds a specific answer by analysing the question. It is a CRUD REST API, and supports GET, PUT and POST. All request and responses use JSON format, but not hypermedia. 
+<br>
 
 ## Resources allocation
-|**Task** | **Student**|**Estimated time**|
-|:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+
+| **Task** | **Student** | **Estimated time** |
+| :------: | :---------: | :----------------: |
+|   All    |    Kimmo    |  All the time...   |
+|          |             |                    |
+|          |             |                    |
+|          |             |                    |
+|          |             |                    |
