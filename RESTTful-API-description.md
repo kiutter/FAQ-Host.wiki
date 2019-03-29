@@ -164,6 +164,7 @@ Question authors are a group af users who distribute the questions to system thr
 <h3>Answer contributor</h3>
 Answer contributors is another group of users, which is different from people that makes the questions. Answer contributors are users that send an answer to a certain question. 
 <br><br><br>
+
 <img src="uploads/Concepts_v1.jpg"></img>
 
 ## API uses
