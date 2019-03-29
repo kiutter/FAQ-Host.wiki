@@ -127,7 +127,7 @@ You can get a maximum of 2.5 points after completing this section.
 |   Answers collection   |                   /api/answers                   |  Collection of all the answers  |
 |      Answer item       | /api/questions/{question id}/answers/{answer id} |           One answer            |
 
-:pencil2: <img src="uploads/FAQ-Api.jpg"></img>
+:pencil2: <img src="uploads/FAQ-Api_v1.jpg"></img>
 
 ## Uniform interface
 
