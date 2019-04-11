@@ -125,9 +125,8 @@ You can get a maximum of 2.5 points after completing this section.
 |     Question item      |     /api/questions/{question id}     |          One question           |
 | Answers for a question | /api/questions/{question id}/answers | Answers for a certain question  |
 |   Answers collection   |             /api/answers             |  Collection of all the answers  |
-|      Answer item       |       /api/answers/{answer id}       |           One answer            |
 
-:pencil2: <img src="uploads/FAQ-Api_v1.jpg"></img>
+:pencil2: <img src="uploads/FAQ-Api_v2.jpg"></img>
 
 ## Uniform interface
 
@@ -173,7 +172,6 @@ You can get a maximum of 1 points after completing this section.
 |     Question item      |         |    X    |           |          |     X      |
 | Answers for a question |    X    |         |           |    X     |            |
 |   Answers collection   |    X    |         |           |          |            |
-|      Answer item       |         |    X    |           |          |     X      |
 
 :pencil2: _Do not forget to include the sequence diagram_
 
