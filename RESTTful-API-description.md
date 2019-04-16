@@ -95,9 +95,9 @@ You can get a maximum of <strong>2 points in this section</strong>
 
 ---
 
-:pencil2: This REST API is a Frequently Asked Questions API, to store and fetch common questions and their possible answers. It is made to store Valtra Engineering questions from designers and store the answers. This project creates the base for the API, for which more resources can be added.
+:pencil2: This REST API is a Frequently Asked Questions API, to store and fetch common questions and their possible answers. It is made to store Valtra Engineering questions from designers and store the answers. This project creates the base for the API, for which more resources can be added. It is needed to have a "repository" which can store the most common questions to enable other users to find answers easily. Currently every question is asked several times a week, and this API / database would save some time. It can only store questions and answers as string (the text content ofcourse). Images and other object types are not supported on this version.
 
-Question is sent from the client with POST command to API, which checks if question already exists. If not, it is created to the database. All questions can be retrieved from client with GET. Also answers can be added from the client to a certain question, with POST. Answer is then stored to the database through API. One question can have multiple answers. Answers and questions can be edited.
+Question is sent from the client with POST command to API, which checks if question already exists. If not, it is created to the database as an unique document (MongoDB). All questions can be retrieved from client with GET and returned to client. Also answers can be added from the client but only to a certain question, with POST. Answers are always related to a question and can't exist without the question. Answer is then stored to the database through API. One question can have multiple answers. Only answers can be edited and deleted.
 
 ## Main concepts and relations
 
@@ -150,19 +150,21 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 <h2>Concepts:</h2>
 <br>
 <h3>User</h3>
-User can be identified as a person, who has a problem or a solution. It is a person who is using the client to distribute data to REST API.
+User can be identified as a person, who has a problem or a solution. It is a person who is using the client to distribute data to REST API. Each question and answer can must have an author (made by user). User is also referred as an author and is included in the question or answer data.
 <br>
 <h3>Question</h3>
-Question is the problem summarized to one sentence. This question is then sent to the API. Question is caused by a problem for which the user is trying to find a solution. One question can have many answers.
+Question is the problem summarized to one sentence. This question is then sent to the API. Question is caused by a problem for which the user is trying to find a solution. Questions are the main essence of this API, since everything is related to a question. One question can have none or many answers. Question must have an author. Each question are unique and can only exist once.
 <br>
 <h3>Answer</h3>
-Answer is considered as a solution for a question. It is always related to a question and cannot exist without having a question for which it answers to. One answer can be linked to only to one question.
+Answer is considered as a solution for a question. It is always related to a question and cannot exist without having a question for which it answers to. One answer can be linked to only to one question. Answer must have an author.
 <br>
-<h3>Question author</h3>
-Question authors are a group af users who distribute the questions to system through REST API. 
+<h3>Posting time</h3>
+Posting time is a specific time, in which the user (author) sends the question or answer through the client to API. The information is stored to the question or answer.
+<h3>Question authors</h3>
+Question authors are a <i>conceptual group af users</i> who distribute the questions to system through REST API. 
 <br>
-<h3>Answer contributor</h3>
-Answer contributors is another group of users, which is different from people that makes the questions. Answer contributors are users that send an answer to a certain question. 
+<h3>Answer contributors</h3>
+Answer contributors is another <i>conceptual group af users</i>, which is different from people that makes the questions. Answer contributors are users that send an answer to a certain question. 
 <br><br><br>
 
 <img src="uploads/Concepts_v1.jpg"></img>
@@ -214,7 +216,9 @@ Client will use the question API. User can ask a question with the client and qu
 <h2>Client 3 - FAQ - Answer client</h2>
 Client will use the answer API. User can see questions and post an answer to that question. Could be used by experts that are located on office.
 <h2>Client 4 - FAQ - Solutions</h2>
-Client will use both APIs. Users can search question and gets an answers to that question.
+Client will use both APIs. Users can search question and gets an answers to that question. 
+<h2>Client 4 - Full FAQ </h2>
+Client will use both APIs. In this user can post a question, see existing questions, add an answer and see the answers for a certain question. On this project, this is going to be implemented.
 <br>
 
 ## Related work
@@ -270,7 +274,7 @@ Another similar API is <u>Alterra.ai FAQ API</u>. It is a full FAQ-API, that fin
 
 | **Task** | **Student** | **Estimated time** |
 | :------: | :---------: | :----------------: |
-|   All    |    Kimmo    |  All the time...   |
+|   All    |    Kimmo    |      5 hours       |
 |          |             |                    |
 |          |             |                    |
 |          |             |                    |
