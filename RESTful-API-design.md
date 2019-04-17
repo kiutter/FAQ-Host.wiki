@@ -119,12 +119,12 @@ You can get a maximum of 2.5 points after completing this section.
 
 :pencil2: _This table might serve you as a guide_
 
-|     Resource name      |             Resource url             |      Resource description       |
-| :--------------------: | :----------------------------------: | :-----------------------------: |
-|  Questions collection  |            /api/questions            | Collection of all the questions |
-|     Question item      |     /api/questions/{question id}     |          One question           |
-| Answers for a question | /api/questions/{question id}/answers | Answers for a certain question  |
-|   Answers collection   |             /api/answers             |  Collection of all the answers  |
+|       Resource name       |                   Resource url                   |       Resource description        |
+| :-----------------------: | :----------------------------------------------: | :-------------------------------: |
+|   Questions collection    |                  /api/questions                  |  Collection of all the questions  |
+|       Question item       |           /api/questions/{question id}           |           One question            |
+|  Answers for a question   |       /api/questions/{question id}/answers       |  Answers for a certain question   |
+| One answer for a question | /api/questions/{question id}/answers/{answer id} | One answer for a certain question |
 
 :pencil2: <img src="uploads/FAQ-Api_v3.jpg"></img>
 
