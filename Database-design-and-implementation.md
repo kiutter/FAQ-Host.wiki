@@ -1,9 +1,9 @@
 # Important information for Deadline 2
 
-
-:bangbang:&nbsp;&nbsp;**This chapter should be completed by Deadline 2** *(see course information at [Lovelace](http://lovelace.oulu.fi))*
+:bangbang:&nbsp;&nbsp;**This chapter should be completed by Deadline 2** _(see course information at [Lovelace](http://lovelace.oulu.fi))_
 
 ---
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Chapter summary</strong>
@@ -13,6 +13,7 @@
 In this section students must design and implement the database structure (mainly the data model).
 
 In this section you must implement:
+
 <ul>
 <li>The database table structure.</li>
 <li>The data models (ORM)</li>
@@ -36,6 +37,7 @@ In this section you must implement:
 ---
 
 ---
+
 <details>
 <summary>
 :heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Chapter evaluation (max 10 points)</strong>
@@ -52,7 +54,9 @@ You can get a maximum of 10 points after completing this section. More detailed 
 # Database design and implementation
 
 ## Database design
+
 ---
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
@@ -83,6 +87,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 ---
 
 ---
+
 <details>
 <summary>
 :heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Evaluation criteria(max 3 points)</strong>
@@ -106,19 +111,16 @@ You can get a maximum of 3 points after completing this section.
 
 ---
 
-:pencil2: *The table can have the following structure*
-
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
-
-:pencil2: *Do not forget to include a diagram presenting the relations*
+:pencil2:
+<img src="uploads/faq-host_model_diagram.png"></img>
+<img src="uploads/faq-host_model_diagram_2.png"></img>
+<img src="uploads/faq-host_model_questions.png"></img>
+<img src="uploads/faq-host_model_answers.png"></img>
 
 ## Database implementation
+
 ---
+
 <details>
 <summary>
 :computer:&nbsp;&nbsp;&nbsp;&nbsp; <strong>TODO: SOFTWARE TO DELIVER IN THIS SECTION</strong>
@@ -130,7 +132,7 @@ You can get a maximum of 3 points after completing this section.
 <li>The ORM models and functions</li>
 <li>A <var>.sql dump</var> of a database or the <var>.db file</var> (if you are using SQlite). You must provide a populated database in order to test your models.</li>
 <li>The scripts used to generate your database (if any)</li>
-<li>If you are using python, the requirements.txt file.</li> 
+<li>If you are using python, the requirements.txt file.</li>
 
 <li>A README.md file containing:
 	<ul>
@@ -144,7 +146,7 @@ You can get a maximum of 3 points after completing this section.
 <li> If you are using python a `requirements.txt` with the dependencies</li>
 </ol>
 
-<strong>NOTE</strong>: Your code MUST be clearly documented.  Check Exercise 1 for examples on how to document the code.
+<strong>NOTE</strong>: Your code MUST be clearly documented. Check Exercise 1 for examples on how to document the code.
 
 <strong> In addition, it should be clear which is the code you have implemented yourself and which is the code that you have borrowed from other sources.</strong>
 
@@ -155,6 +157,7 @@ You can get a maximum of 3 points after completing this section.
 ---
 
 ---
+
 <details>
 <summary>
 :heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Evaluation criteria(max 4.5 points)</strong>
@@ -184,10 +187,13 @@ You can get a maximum of 3 points after completing this section.
 </details>
 
 ---
-:pencil2: *You do not need to write anything in this section, just complete the implementation.*
+
+:pencil2: _You do not need to write anything in this section, just complete the implementation._
 
 ### Database testing
+
 ---
+
 <details>
 <summary>
 :computer:&nbsp;&nbsp;<strong>Software that must be included in the section</strong>
@@ -220,6 +226,7 @@ In this course, showing that your code works is primarily your responsibility. T
 ---
 
 ---
+
 <details>
 <summary>
 :heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Evaluation criteria(max 2.5 points)</strong>
@@ -249,14 +256,16 @@ In this section you can get a maximum of 2.5 points.
 
 </details>
 
-:pencil2: *You do not need to write anything here. Just complete the implementation*
+:pencil2: _You do not need to write anything here. Just complete the implementation_
 
 ---
-## Resources allocation 
-|**Task** | **Student**|**Estimated time**|
-|:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+
+## Resources allocation
+
+| **Task** | **Student** | **Estimated time** |
+| :------: | :---------: | :----------------: |
+|          |             |                    |
+|          |             |                    |
+|          |             |                    |
+|          |             |                    |
+|          |             |                    |
