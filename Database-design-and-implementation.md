@@ -112,9 +112,12 @@ You can get a maximum of 3 points after completing this section.
 ---
 
 :pencil2:
-<img src="uploads/faq-host_model_diagram.png"></img>
-<img src="uploads/faq-host_model_diagram_2.png"></img>
-<img src="uploads/faq-host_model_questions.png"></img>
+<b>Model diagrams:</b>
+<img src="uploads/faq-host_model_diagram.png"></img><br>
+<img src="uploads/faq-host_model_diagram_2.png"></img><br>
+<b>Attributes in questions-model:</b>
+<img src="uploads/faq-host_model_questions.png"></img><br>
+<b>Attributes in answers-model:</b>
 <img src="uploads/faq-host_model_answers.png"></img>
 
 ## Database implementation
