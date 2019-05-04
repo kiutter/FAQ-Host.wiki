@@ -246,6 +246,8 @@ You can get a maximum of 13.5 points in this section:
 ---
 
 :pencil2: <strong>Include here the link to the hypermedia API documentation </strong>
+FAQ-Host API documentation: https://faqhost.docs.apiary.io/#
+HAL-FORMS documentation: https://rwcbook.github.io/hal-forms/
 
 ## REST conformance
 
