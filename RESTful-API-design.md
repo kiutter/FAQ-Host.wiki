@@ -173,6 +173,17 @@ You can get a maximum of 1 points after completing this section.
 | Answers for a question |    X    |         |           |    X     |            |
 | Answer for a question  |    X    |    X    |           |          |     X      |
 
+|      **Resource**      | **Method** |              **Description**               |
+| :--------------------: | :--------: | :----------------------------------------: |
+|  Questions collection  |    GET     |        Get all available questions         |
+|  Questions collection  |    POST    |        Post a new question instance        |
+|     Question item      |    GET     |         Get data for one question          |
+| Answers for a question |    GET     | Get all available answers for one question |
+| Answers for a question |    POST    |     Post a new answer to one question      |
+| Answer for a question  |    GET     |  Get one specific answer for one question  |
+| Answer for a question  |    PUT     |           Edit a specific answer           |
+| Answer for a question  |   DELETE   |          Delete a specific answer          |
+
 :pencil2: _Do not forget to include the sequence diagram_
 
 ## API design
