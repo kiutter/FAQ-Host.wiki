@@ -317,7 +317,7 @@ information it needs. This is called <b>stateleness</b>. This API also uses HAL-
 
 | **Task** | **Student** | **Estimated time** |
 | :------: | :---------: | :----------------: |
-|          |             |                    |
+|   All    | Kimmo Utter |      25 hours      |
 |          |             |                    |
 |          |             |                    |
 |          |             |                    |

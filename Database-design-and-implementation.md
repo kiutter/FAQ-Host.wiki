@@ -267,7 +267,7 @@ In this section you can get a maximum of 2.5 points.
 
 | **Task** | **Student** | **Estimated time** |
 | :------: | :---------: | :----------------: |
-|          |             |                    |
+|   All    | Kimmo Utter |      45 hours      |
 |          |             |                    |
 |          |             |                    |
 |          |             |                    |
