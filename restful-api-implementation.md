@@ -1,9 +1,9 @@
 # Important information for Deadline 4
 
-
-:bangbang:&nbsp;&nbsp;**This chapter should be completed by Deadline 4** *(see course information at [Lovelace](http://lovelace.oulu.fi))*
+:bangbang:&nbsp;&nbsp;**This chapter should be completed by Deadline 4** _(see course information at [Lovelace](http://lovelace.oulu.fi))_
 
 ---
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Chapter summary</strong>
@@ -23,6 +23,7 @@ In this section you must implement the RESTful API designed in the previous sect
 ---
 
 ---
+
 <details>
 <summary>
 :heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Chapter evaluation (max 19 points)</strong>
@@ -41,6 +42,7 @@ You can get a maximum of 19 points after completing this section. More detailed 
 ## List of implemented resources
 
 ---
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
@@ -56,6 +58,7 @@ A list of all implemented resources. Consider that not all resources that you ha
 ---
 
 ---
+
 <details>
 <summary>
 :heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Evaluation criteria(max 0.5 points)</strong>
@@ -72,13 +75,17 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 ---
 
+:pencil2: _Write here your text_
 
-
-:pencil2: *Write here your text*
-
-
+|       Resource name       |                   Resource url                   |       Resource description        |
+| :-----------------------: | :----------------------------------------------: | :-------------------------------: |
+|   Questions collection    |                  /api/questions                  |  Collection of all the questions  |
+|       Question item       |           /api/questions/{question id}           |           One question            |
+|  Answers for a question   |       /api/questions/{question id}/answers       |  Answers for a certain question   |
+| One answer for a question | /api/questions/{question id}/answers/{answer id} | One answer for a certain question |
 
 ## Resources implementation
+
 <details>
 <summary>
 :computer:&nbsp;&nbsp;&nbsp;&nbsp; <strong>TODO: SOFTWARE TO DELIVER IN THIS SECTION</strong>
@@ -110,6 +117,7 @@ A list of all implemented resources. Consider that not all resources that you ha
 ---
 
 ---
+
 <details>
 <summary>
 :heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Evaluation criteria(max 4.5 points)</strong>
@@ -135,9 +143,11 @@ In this section you can get a maximum of <strong>4.5</strong> points:
 </details>
 
 ---
-:pencil2: *You do not need to write anything in this section, just complete the implementation.*
+
+:pencil2: _You do not need to write anything in this section, just complete the implementation._
 
 ### RESTful API testing
+
 <details>
 <summary>
 :computer:&nbsp;&nbsp;&nbsp;&nbsp; <strong>TODO: SOFTWARE TO DELIVER IN THIS SECTION</strong>
@@ -174,6 +184,7 @@ As with the database tests, in this section it is your responsibility that your 
 ---
 
 ---
+
 <details>
 <summary>
 :heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Evaluation criteria(max 14 points)</strong>
@@ -195,13 +206,15 @@ In this section you can get a maximum of <strong>14</strong> points:
 </details>
 
 ---
-:pencil2: *You do not need to write anything in this section, just complete the implementation.*
+
+:pencil2: _You do not need to write anything in this section, just complete the implementation._
 
 ## Resources allocation
-|**Task** | **Student**|**Estimated time**|
-|:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+
+| **Task** | **Student** | **Estimated time** |
+| :------: | :---------: | :----------------: |
+|          |             |                    |
+|          |             |                    |
+|          |             |                    |
+|          |             |                    |
+|          |             |                    |
