@@ -161,10 +161,10 @@ Answer is considered as a solution for a question. It is always related to a que
 <h3>Posting time</h3>
 Posting time is a specific time, in which the user (author) sends the question or answer through the client to API. The information is stored to the question or answer.
 <h3>Question authors</h3>
-Question authors are a <i>conceptual group af users</i> who distribute the questions to system through REST API. 
+Question authors are a <i>conceptual group af users</i> who distribute the questions to system through REST API. These are not resources or visible in this REST API, only to clarify the imaginary group of participants using this API.
 <br>
 <h3>Answer contributors</h3>
-Answer contributors is another <i>conceptual group af users</i>, which is different from people that makes the questions. Answer contributors are users that send an answer to a certain question. 
+Answer contributors is another <i>conceptual group af users</i>, which is different from people that makes the questions. Answer contributors are users that send an answer to a certain question. These are not resources or visible in this REST API, only to clarify the imaginary group of participants using this API.
 <br><br><br>
 
 <img src="uploads/Concepts_v1.jpg"></img>
