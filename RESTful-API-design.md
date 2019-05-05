@@ -297,6 +297,11 @@ You can get a maximum of 8 points in this section:
 
 :pencil2: _Write here your text_
 
+FAQ-Host meets the <b>addressability</b> requirement of the REST API, by offering an unique URI for each resource. Resources can be addressed by GET/POST/PUT/DELETE methods that are pointed to a certain URI. This is why this API is fulfilling the
+<b>uniform interface</b> principle as well. All the communication between host and client are done through these HTTP-methods, so the interface is same for all actions. Everytime a request is made with the methods mentioned earlier, the client ends up back
+where it started. These requests are made in an isolation, so that no previous requests are needed. Each request includes all the
+information it needs. This is called <b>stateleness</b>. This API also uses HAL-FORMS hypermedia to ensure the <b>connectedness</b>. Each response returned also returns links and a self-link to provide the client information of how the data was.
+
 ## Resources allocation
 
 | **Task** | **Student** | **Estimated time** |
