@@ -213,7 +213,7 @@ In this section you can get a maximum of <strong>14</strong> points:
 
 | **Task** | **Student** | **Estimated time** |
 | :------: | :---------: | :----------------: |
-|   All    | Kimmo Utter |      35 hours      |
+|   All    | Kimmo Utter |      40 hours      |
 |          |             |                    |
 |          |             |                    |
 |          |             |                    |

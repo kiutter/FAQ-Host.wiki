@@ -1,18 +1,19 @@
 # Important information for Deadline 5
 
-
-:bangbang:&nbsp;&nbsp;**This chapter should be completed by Deadline 5** *(see course information at [Lovelace](http://lovelace.oulu.fi))*
+:bangbang:&nbsp;&nbsp;**This chapter should be completed by Deadline 5** _(see course information at [Lovelace](http://lovelace.oulu.fi))_
 
 ---
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Chapter summary</strong>
 </summary>
 
 <bloquote>
-In this section your group must design, implement and test a client application that uses the RESTful API implemented by you. The application MUST provide a GUI for a user to control it. If you want to implement a machine-to-machine application please contact the assistants first.  If you utilize HTML and JavaScript, it is mandatory that the HTML is contained in static files. It means that your server cannot generate HTML dynamically (using PHP or JSP).  All modifications made to the webpage must be done in the client side using javascript. Of course,  you can use anchors (<a>) to load a new URL. Please, consider  the <a href="http://en.wikipedia.org/wiki/Same_origin_policy">Same Origin Policy"</a>  because it might cause problems to your client implementation. It is recommend to host the files in a local HTTP server and not directly in your file system. We will give you more instructions in Exercise 4. 
+In this section your group must design, implement and test a client application that uses the RESTful API implemented by you. The application MUST provide a GUI for a user to control it. If you want to implement a machine-to-machine application please contact the assistants first.  If you utilize HTML and JavaScript, it is mandatory that the HTML is contained in static files. It means that your server cannot generate HTML dynamically (using PHP or JSP).  All modifications made to the webpage must be done in the client side using javascript. Of course,  you can use anchors (<a>) to load a new URL. Please, consider  the <a href="http://en.wikipedia.org/wiki/Same_origin_policy">Same Origin Policy"</a>  because it might cause problems to your client implementation. It is recommend to host the files in a local HTTP server and not directly in your file system. We will give you more instructions in Exercise 4.
 
 It is not mandatory to write code for test the application. Client testing would be considered extra work.</strong>
+
 <h3>CHAPTER GOALS</h3>
 <ul>
 <li>Learn how to use APIs</li>
@@ -25,6 +26,7 @@ It is not mandatory to write code for test the application. Client testing would
 ---
 
 ---
+
 <details>
 <summary>
 :heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Chapter evaluation (max 15.5 points)</strong>
@@ -40,10 +42,12 @@ You can get a maximum of 15.5 points after completing this section. More detaile
 
 # RESTful Client
 
-
 ## Client application description
+
 ### Overview
+
 ---
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
@@ -52,7 +56,6 @@ You can get a maximum of 15.5 points after completing this section. More detaile
 <bloquote>
 You must provide a description of the application. You must clarify which are the goals of the application and why a user would like to use this application. <strong>You must also state what is the functionality provided by the RESTful API used by this application.</strong>
 
-
 </bloquote>
 
 </details>
@@ -60,6 +63,7 @@ You must provide a description of the application. You must clarify which are th
 ---
 
 ---
+
 <details>
 <summary>
 :heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Evaluation criteria(max 1.0 points)</strong>
@@ -74,12 +78,15 @@ You can get a maximum of 1.0 points in this section:
 </bloquote>
 
 </details>
-
+:pencil2: _Write here your text_<br>
+<b>FAQHost</b> is a website which works as a client to the REST API. It has a simple GUI, which enables the user to add questions and answers to existing questions. With it user can also modify and delete answers. Client handles the responses and error-messages from API and shows them to user. The client is easily accessible because it is a website and should be easy to use. <br>
+REST API provides the URI's to which the client sends requests to. The REST API functions according to the request and sends a response to client.
 ---
 
 ### Functional requirements
 
 ---
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
@@ -95,6 +102,7 @@ Provide a use case diagram of your application. For each case, specify which is 
 ---
 
 ---
+
 <details>
 <summary>
 :heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Evaluation criteria(max 2.0 points)</strong>
@@ -112,16 +120,16 @@ You can get a maximum of 2.0 points in this section:
 
 ---
 
-
-
-:pencil2: *Write here your text*
-
-
+:pencil2: _Write here your text_<br>
+Here is a use case of a person, who has a question. Person uses the client to post it to FAQHost from which another user sees it. Few persons add a answer to this question. Answers can be edited or deleted by someone else.
+<img src="uploads/use_case.jpg"></img>
 
 ## Client design
+
 ### GUI layout
 
 ---
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
@@ -136,6 +144,7 @@ Draw a diagram of the client layout. Students can use any software they want to 
 ---
 
 ---
+
 <details>
 <summary>
 :heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Evaluation criteria(max 1.5 points)</strong>
@@ -153,11 +162,13 @@ You can get a maximum of 1.5 points in this section:
 
 ---
 
-:pencil2: *Add your diagrams here*
+:pencil2: _Add your diagrams here_
+<img src="uploads/client_sketch.png"></img>
 
 ### Screen workflow
 
 ---
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
@@ -173,6 +184,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 ---
 
 ---
+
 <details>
 <summary>
 :heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Evaluation criteria(max 1.0 points)</strong>
@@ -190,11 +202,14 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-:pencil2: *Add your diagrams here*
+:pencil2: _Add your diagrams here_<br>
+The FAQHost is fairly simple and can be fit in to one screen. However, the screen can re-generate according to user behaviour. For an example: create tables and lists when button is clicked.
+<img src="uploads/client_sketch.png"></img>
 
 ## Client implementation
 
 ---
+
 <details>
 <summary>
 :computer:&nbsp;&nbsp;&nbsp;&nbsp; <strong>TODO: SOFTWARE TO DELIVER IN THIS SECTION</strong>
@@ -225,6 +240,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 ---
 
 ---
+
 <details>
 <summary>
 :heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Evaluation criteria(max 10 points)</strong>
@@ -266,13 +282,16 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-:pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
+:pencil2: _Implement your client and include a few screenshots of the final version of the client to show that meets the requirements_
+<img src="uploads/client.png"></img>
+<img src="uploads/client.gif"></img>
 
 ## Resources allocation
-|**Task** | **Student**|**Estimated time**|
-|:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+
+| **Task** | **Student** | **Estimated time** |
+| :------: | :---------: | :----------------: |
+|   All    | Kimmo Utter |         25         |
+|          |             |                    |
+|          |             |                    |
+|          |             |                    |
+|          |             |                    |
