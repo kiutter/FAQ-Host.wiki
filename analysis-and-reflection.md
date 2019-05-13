@@ -1,9 +1,9 @@
 # Important information for final deadline
 
-
-:bangbang:&nbsp;&nbsp;**This chapter should be completed by final deadline** *(see course information at [Lovelace](http://lovelace.oulu.fi))*
+:bangbang:&nbsp;&nbsp;**This chapter should be completed by final deadline** _(see course information at [Lovelace](http://lovelace.oulu.fi))_
 
 ---
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Chapter summary</strong>
@@ -18,7 +18,6 @@ In this section we would like that you reflect about the work you have done duri
 </ul>
 In this section we are going to evaluate also the project management
 
-
 </bloquote>
 
 </details>
@@ -26,6 +25,7 @@ In this section we are going to evaluate also the project management
 ---
 
 ---
+
 <details>
 <summary>
 :heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Chapter evaluation (max 7.5 points)</strong>
@@ -44,6 +44,7 @@ You can get a maximum of 4.5 points after completing the Analysis and Reflection
 ## Future Work
 
 ---
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
@@ -59,6 +60,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 ---
 
 ---
+
 <details>
 <summary>
 :heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Evaluation criteria(max 1.5 points)</strong>
@@ -74,15 +76,14 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 ---
 
-
-
-:pencil2: *Write here your text*
-
-
+:pencil2: _Write here your text_<br>
+Especially the coding of the REST API needs to be developed. This project was educational for me in many aspects. Main goal was to learn REST principles, but since I didn't have much programming experience before, I had to do a lot of learning in that area as well. <br>
+The coding could be cleaned and compressed a lot. Also separated to invidual functions. I'd also add a model for author/user to provide more data and statistics like amount of questions etc.
 
 ## Lessons learnt
 
 ---
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
@@ -98,6 +99,7 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 ---
+
 <details>
 <summary>
 :heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Evaluation criteria(max 1.0 points)</strong>
@@ -113,15 +115,14 @@ Discuss in this section the things that you would have done differently if you s
 
 ---
 
-
-
-:pencil2: *Write here your text*
-
-
+:pencil2: _Write here your text_<br>
+If I started this course again, I would do all the exercises and read materials first, before starting the project. I started doing project to check if I'm capable to do enough programming to pass this course. But after I had done some features and hit my head to the wall with some problems, the solution was already in the exercises. I should have trusted myself and my skills and believe I can survive the programming part. <br>
+I'd also probably choose another Hypermedia format, which supports profiles etc better than HAL. I understood the meaning of all that during the project and didn't wan't to change everything after choosing HAL.
 
 ## Comments about the project
 
 ---
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
@@ -137,6 +138,7 @@ Comment where you encountered the main difficulties while doing your project wor
 ---
 
 ---
+
 <details>
 <summary>
 :heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Evaluation criteria(max 1.0 points)</strong>
@@ -152,15 +154,13 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-
-
-:pencil2: *Write here your text*
-
-
+:pencil2: _Write here your text_<br>
+The easiest part was to find help and material from the sources from internet. NodeJS and Javascript are very common and well documented. The most difficult part was to understand concept of hypermedia. Also as stated before, the most difficult part was to learn programming, while learning REST Principles. But I managed to do that ok.
 
 ## Comments about the course
 
 ---
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
@@ -169,7 +169,6 @@ Comment where you encountered the main difficulties while doing your project wor
 <bloquote>
 Make sincere comments about the course. How this course could be improved? What should be changed? What should not be changed?
 
-
 </bloquote>
 
 </details>
@@ -177,6 +176,7 @@ Make sincere comments about the course. How this course could be improved? What 
 ---
 
 ---
+
 <details>
 <summary>
 :heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Evaluation criteria(max 1.0 points)</strong>
@@ -192,10 +192,14 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: _Write here your text_<br>
+This was the most well planned course for remote students! Material was easily available and especially the exercises could be returned and checked automatically. Having a flexible deadlines helped to run this course with full daytime job and family.<br>
+I'd however improve the description of the exercises. I had some difficulties at understanding what was expeted to do. For an example, for some tasks I didn't understand I had to use existing snippets of code from examples. Wasted a lot of time for small things, however I should have used more the support from course staff which was well available.
 
 # Project management
+
 ---
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Project management</strong>
@@ -210,6 +214,7 @@ This section should not contain anything. Just be sure that meeting notes and re
 ---
 
 ---
+
 <details>
 <summary>
 :heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Evaluation criteria(max 3.0 points)</strong>
@@ -227,13 +232,14 @@ This section should not contain anything. Just be sure that meeting notes and re
 
 ---
 
-:pencil2: *You do not need to write anything here. Just be sure that your meeting notes and resource allocation are up to date*
+:pencil2: _You do not need to write anything here. Just be sure that your meeting notes and resource allocation are up to date_
 
 ## Resources allocation
-|**Task** | **Student**|**Estimated time**|
-|:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+
+| **Task** | **Student** | **Estimated time** |
+| :------: | :---------: | :----------------: |
+|          |             |                    |
+|          |             |                    |
+|          |             |                    |
+|          |             |                    |
+|          |             |                    |
